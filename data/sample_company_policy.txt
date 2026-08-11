@@ -1,0 +1,30 @@
+Acme Corp Remote Work Policy (Effective January 2026)
+
+1. Eligibility
+Full-time employees who have completed their 90-day probation period are eligible to
+work remotely up to 3 days per week, subject to manager approval. Contractors and
+interns are not eligible for remote work under this policy.
+
+2. Core Hours
+All remote employees must be online and reachable between 10:00 AM and 3:00 PM in
+their local time zone, regardless of which days they work remotely.
+
+3. Equipment
+Acme Corp will provide a laptop, monitor, and a one-time $300 home office stipend for
+employees approved for regular remote work. Employees are responsible for maintaining
+a reliable internet connection of at least 25 Mbps.
+
+4. Security Requirements
+Remote employees must use the company VPN when accessing internal systems and must
+enable full-disk encryption on any device used for work. Use of public Wi-Fi without
+the VPN active is strictly prohibited.
+
+5. Performance Reviews
+Remote work arrangements are reviewed quarterly alongside standard performance
+reviews. Managers may revoke remote work privileges if productivity or availability
+standards are not met.
+
+6. Termination of Remote Work Privileges
+Acme Corp reserves the right to end an employee's remote work arrangement at any time
+with two weeks' written notice, except in cases of policy violation, where privileges
+may be revoked immediately.
