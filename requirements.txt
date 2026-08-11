@@ -1,0 +1,17 @@
+# Core RAG dependencies
+sentence-transformers>=3.0.1     # local embedding model (no API key needed)
+chromadb>=0.5.5                  # local persistent vector database
+pypdf>=4.3.1                     # PDF parsing
+python-docx>=1.1.2               # DOCX parsing
+numpy>=1.26
+
+# LLM providers (you only strictly need ONE of these — see config.py / README)
+openai>=1.40.0                   # also used for Groq, which is OpenAI-API-compatible
+ollama>=0.3.3                    # if using a local model via Ollama (llama3.2, phi3, etc.)
+
+# UI
+streamlit>=1.38.0
+
+# Utilities
+python-dotenv>=1.0.1
+tqdm>=4.66
